@@ -1,5 +1,8 @@
 # Module 1 — Infrastructure as Code with Terraform
 
+Access key ID,Secret access key
+AKIA5TY3XPDWS6RRYHDZ,NBthhQ99tk0QJq55EtW3zBZu3wM95KEvYZWXcTRD
+
 > Set up AWS credentials, configure GitHub repositories, and provision the entire AWS infrastructure (VPC, EKS, RDS, ECR, IAM, Secrets Manager) using Terraform.
 > Estimated time: 2–3 hours.
 
